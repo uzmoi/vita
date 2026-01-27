@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "cspell": "^9.6.0",
+    "lefthook": "^2.0.15"
+  }
+}
