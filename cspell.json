@@ -2,5 +2,5 @@
   "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
   "useGitignore": true,
   "ignorePaths": ["pnpm-lock.yaml", ".git", "__snapshots__"],
-  "words": []
+  "words": ["evenodd", "preact", "serde", "tauri", "uzmoi", "vite", "vitest"]
 }

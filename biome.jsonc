@@ -1,0 +1,46 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.11/schema.json",
+  "files": { "ignoreUnknown": true },
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "formatter": {
+    "indentStyle": "space"
+  },
+  "assist": {
+    "actions": { "recommended": true }
+  },
+  "linter": {
+    "enabled": true,
+    "includes": ["**", "!**/*.d.ts"],
+    "domains": {
+      "project": "all",
+      "test": "all"
+    },
+    "rules": {
+      "recommended": true,
+      "nursery": {
+        "noFloatingPromises": "warn"
+      },
+      "correctness": {
+        "noEmptyCharacterClassInRegex": "off",
+        "useImportExtensions": "off"
+      },
+      "style": {
+        "noNonNullAssertion": "off",
+        "noUnusedTemplateLiteral": "warn",
+        "useNamingConvention": {
+          "level": "warn",
+          "options": {
+            "conventions": [
+              { "selector": { "kind": "typeLike" }, "formats": ["PascalCase"] },
+              { "formats": ["camelCase", "PascalCase"] }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
