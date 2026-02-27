@@ -5,3 +5,6 @@ minimumReleaseAge: 10080 # 1 week
 
 publicHoistPattern:
   - '@typescript/*'
+
+overrides:
+  vite: '^8.0.0-beta.13'
