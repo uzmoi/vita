@@ -1,5 +1,6 @@
 packages:
   - app
+  - website
 
 minimumReleaseAge: 10080 # 1 week
 
