@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@rizzzse/datetime": "^0.3.0",
     "preact": "^10.27.2"
   },
   "devDependencies": {

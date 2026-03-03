@@ -36,6 +36,10 @@
           "options": {
             "conventions": [
               { "selector": { "kind": "typeLike" }, "formats": ["PascalCase"] },
+              {
+                "selector": { "kind": "const" },
+                "formats": ["camelCase", "PascalCase", "CONSTANT_CASE"]
+              },
               { "formats": ["camelCase", "PascalCase"] }
             ]
           }
